@@ -1,0 +1,26 @@
+Proposed,Reference,Profile,Observed_Advantage_pp,Bootstrap_Mean_pp,CI_Lower_pp,CI_Upper_pp,Primary_Endpoint_Family,Adjusted_CI_Lower_pp,Adjusted_CI_Upper_pp,Positive_Bootstrap_Fraction,Interpretation
+E11_MQLGNet,E11A_Fixed_Fusion,clean,0.312022,0.318662,-0.244897,0.879188,False,NaN,NaN,0.8706,CI includes zero
+E11_MQLGNet,E11A_Fixed_Fusion,mean_mask_f1,0.967571,0.970416,0.521030,1.431216,True,0.458636,1.505456,1.0000,Favors first model
+E11_MQLGNet,E11A_Fixed_Fusion,mean_mask_drop,0.655550,0.651754,0.185940,1.132049,False,NaN,NaN,0.9966,Favors first model
+E11_MQLGNet,E11A_Fixed_Fusion,mean_background_f1,-8.408271,-8.429758,-9.666887,-7.192273,False,NaN,NaN,0.0000,Favors reference
+E11_MQLGNet,E11A_Fixed_Fusion,mean_background_drop,-8.720293,-8.748420,-10.068368,-7.439291,False,NaN,NaN,0.0000,Favors reference
+E11_MQLGNet,E11B_Adaptive_Fusion,clean,0.863171,0.866656,0.257690,1.474037,False,NaN,NaN,0.9980,Favors first model
+E11_MQLGNet,E11B_Adaptive_Fusion,mean_mask_f1,0.784950,0.785621,0.312115,1.252609,True,0.256956,1.326783,0.9992,Favors first model
+E11_MQLGNet,E11B_Adaptive_Fusion,mean_mask_drop,-0.078222,-0.081035,-0.517072,0.364618,False,NaN,NaN,0.3590,CI includes zero
+E11_MQLGNet,E11B_Adaptive_Fusion,mean_background_f1,-5.144732,-5.158205,-6.207921,-4.128885,False,NaN,NaN,0.0000,Favors reference
+E11_MQLGNet,E11B_Adaptive_Fusion,mean_background_drop,-6.007903,-6.024861,-7.194187,-4.859971,False,NaN,NaN,0.0000,Favors reference
+E11_MQLGNet,E03_MobileNetV3_Large,clean,0.530157,0.538750,-0.152714,1.213684,False,NaN,NaN,0.9362,CI includes zero
+E11_MQLGNet,E03_MobileNetV3_Large,mean_mask_f1,-0.489424,-0.486176,-1.133412,0.142841,False,NaN,NaN,0.0674,CI includes zero
+E11_MQLGNet,E03_MobileNetV3_Large,mean_mask_drop,-1.019581,-1.024926,-1.379985,-0.673848,False,NaN,NaN,0.0000,Favors reference
+E11_MQLGNet,E03_MobileNetV3_Large,mean_background_f1,12.491410,12.486324,11.183098,13.797441,False,NaN,NaN,1.0000,Favors first model
+E11_MQLGNet,E03_MobileNetV3_Large,mean_background_drop,11.961252,11.947574,10.481104,13.366005,False,NaN,NaN,1.0000,Favors first model
+E11_MQLGNet,E08_Lung_Only,clean,8.301733,8.319576,7.011154,9.685394,False,NaN,NaN,1.0000,Favors first model
+E11_MQLGNet,E08_Lung_Only,mean_mask_f1,30.903170,30.917166,29.915844,31.959068,False,NaN,NaN,1.0000,Favors first model
+E11_MQLGNet,E08_Lung_Only,mean_mask_drop,22.601437,22.597590,21.330408,23.872158,False,NaN,NaN,1.0000,Favors first model
+E11_MQLGNet,E08_Lung_Only,mean_background_f1,-30.648385,-30.650684,-32.319259,-28.978236,False,NaN,NaN,0.0000,Favors reference
+E11_MQLGNet,E08_Lung_Only,mean_background_drop,-38.950118,-38.970259,-40.393154,-37.585795,False,NaN,NaN,0.0000,Favors reference
+E11B_Adaptive_Fusion,E11A_Fixed_Fusion,clean,-0.551149,-0.547994,-1.174935,0.058995,False,NaN,NaN,0.0396,CI includes zero
+E11B_Adaptive_Fusion,E11A_Fixed_Fusion,mean_mask_f1,0.182622,0.184795,-0.299006,0.661739,False,NaN,NaN,0.7768,CI includes zero
+E11B_Adaptive_Fusion,E11A_Fixed_Fusion,mean_mask_drop,0.733771,0.732789,0.264236,1.217178,False,NaN,NaN,0.9986,Favors first model
+E11B_Adaptive_Fusion,E11A_Fixed_Fusion,mean_background_f1,-3.263539,-3.271553,-4.438000,-2.128249,False,NaN,NaN,0.0000,Favors reference
+E11B_Adaptive_Fusion,E11A_Fixed_Fusion,mean_background_drop,-2.712390,-2.723559,-4.005606,-1.437660,False,NaN,NaN,0.0000,Favors reference

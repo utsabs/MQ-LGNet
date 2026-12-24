@@ -1,0 +1,6 @@
+Class,Images,Accepted,Mean_Dice,Mean_IoU,Supplied_correct,Automatic_correct
+COVID,10,10,0.82091,0.698336,10,10
+Overall,40,40,0.820836,0.700603,37,37
+Normal,10,10,0.870444,0.771375,9,9
+Lung_Opacity,10,10,0.849058,0.739635,8,8
+Viral Pneumonia,10,10,0.742931,0.593067,10,10

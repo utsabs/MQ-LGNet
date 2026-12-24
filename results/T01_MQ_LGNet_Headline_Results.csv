@@ -1,0 +1,9 @@
+Metric,Value_Percent,CI_Lower_Percent,CI_Upper_Percent
+Test Accuracy,94.914719,94.119507,95.645348
+Test Macro F1,95.658672,94.918692,96.358514
+Test Balanced Accuracy,95.176233,94.299896,95.997208
+Test Macro ROC AUC,99.268885,NaN,NaN
+Test Macro Average Precision,98.765686,NaN,NaN
+Mean Mask-Perturbed Macro F1,94.639091,NaN,NaN
+Worst Mask-Perturbed Macro F1,92.240293,NaN,NaN
+Mean Background-Perturbed Macro F1,56.708554,NaN,NaN
